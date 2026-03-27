@@ -1,0 +1,4 @@
+torch>=2.0.0
+jieba>=0.42.1
+tqdm>=4.65.0
+tensorboard>=2.13.0
